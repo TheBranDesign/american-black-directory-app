@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-abd-gold: #D4A017;
+  --color-abd-gold-light: #E8BA3C;
+  --color-abd-gold-dark: #A67B0D;
+  --color-abd-obsidian: #11161F;
+  --color-abd-charcoal: #1E1E1E;
+  --color-abd-surface: #161C26;
+  --color-abd-crimson: #FC3C3C;
+  --font-display: "Barlow", sans-serif;
+  --font-sans: "Lato", sans-serif;
+  --font-serif: "Merriweather", serif;
+  --font-label: "Montserrat", sans-serif;
+}
+
+:root {
+  font-family: "Lato", system-ui, -apple-system, sans-serif;
+}
+
+.font-display { font-family: "Barlow", sans-serif; }
+.font-label { font-family: "Montserrat", sans-serif; }
+.font-serif-editorial { font-family: "Merriweather", serif; }
+
+/* Hide scrollbars cleanly for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Subtle gold shimmer */
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(212, 160, 23, 0.35); }
+  50% { box-shadow: 0 0 0 8px rgba(212, 160, 23, 0); }
+}
+.pulse-gold { animation: pulse-gold 2.4s infinite; }
